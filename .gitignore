@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local datasets (Katta hajmli datasetlarni GitHubga yuklamaslik uchun)
+ocr_dataset/
+
+# Virtual muhit
+venv/
+.env
